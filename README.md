@@ -27,4 +27,5 @@ A responsive static website for GitHub Pages. It uses plain HTML, CSS and JavaSc
 - The site is static and can be hosted on GitHub Pages for free.
 - Google Fonts are loaded from Google Fonts; if a visitor is offline, fallback fonts will be used.
 - The website describes the weekly Google Meet model and flexible timing. It does not include a booking or payment system.
+- The Mathematics Support card now scrolls to a dedicated section, where the enquiry button opens a pre-addressed email with a suggested message.
 - Course pages reflect the curriculum and project ideas supplied for this first draft.
